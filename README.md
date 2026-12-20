@@ -1,4 +1,3 @@
-```html
 <div align="center">
   <img src="./banner-jesus.png" width="100%" alt="Jesús Almeyda Chico - Ingeniería de Sistemas" />
 </div>
@@ -155,4 +154,3 @@ Este proyecto me permitió trabajar con herramientas de desarrollo, bases de dat
 **"Cada proyecto es una oportunidad para aprender y construir algo mejor."**
 
 </div>
-```
