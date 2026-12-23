@@ -12,7 +12,7 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/jes%C3%BAs-almeyda-chico-20377b342/">
+<a href="https://www.linkedin.com/in/jesus-almeyda-chico/">
   <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 <a href="mailto:jesusalmeyda06112@gmail.com">
@@ -137,7 +137,7 @@ Este proyecto me permitió trabajar con herramientas de desarrollo, bases de dat
   <img src="https://img.shields.io/badge/Enviar%20un%20correo-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
-<a href="https://www.linkedin.com/in/jes%C3%BAs-almeyda-chico-20377b342/">
+<a href="https://www.linkedin.com/in/jesus-almeyda-chico/">
   <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 
